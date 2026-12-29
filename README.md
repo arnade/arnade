@@ -1,7 +1,7 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=soft&color=0:050A0F,45:111A2E,100:050A0F&height=210&section=header&text=Hi%20I'm%20Arnau&fontSize=70&fontColor=00D1FF&animation=twinkling" /> </p> <p align="center"> <img src="https://img.shields.io/badge/ROLE-IT%20SYSTEMS-00D1FF?style=for-the-badge&logo=target&logoColor=050A0F" /> <img src="https://img.shields.io/badge/STUDIES-DAW%20STUDENT-7000FF?style=for-the-badge&logo=bookstack&logoColor=white" /> <img src="https://img.shields.io/badge/PROGRESS-45%25-00FF85?style=for-the-badge&logo=progress&logoColor=050A0F" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050A0F,50:00D1FF,100:7000FF&height=2&section=header" /> </p>
-🌑 Dashboard Statistics
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=arnade&show_icons=true&theme=dark&bg_color=050A0F&title_color=00D1FF&text_color=FFFFFF&icon_color=00FF85&hide_border=true&rank_icon=github" width="48%" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arnade&layout=compact&theme=dark&bg_color=050A0F&title_color=7000FF&text_color=FFFFFF&hide_border=true" width="45%" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7000FF,50:00D1FF,100:050A0F&height=2&section=header" /> </p>
-💻 System Stack
-<p align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,linux,docker,git&theme=dark&perline=9" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050A0F,50:00FF85,100:7000FF&height=2&section=header" /> </p>
-📈 Contribution Radar
-<p align="center"> <img src="https://streak-stats.demolab.com?user=arnade&theme=dark&background=050A0F&ring=00D1FF&fire=00D1FF&currStreakLabel=00D1FF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true" width="100%" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A0F,50:7000FF,100:00D1FF&height=110&section=footer&bgHeight=0" /> </p>
+<p align="center">
+  <img src="assets/hero.svg" alt="Hi, I'm Arnau. I build sites and apps with PHP and Symfony." width="100%" align="top">
+  <img src="assets/details.svg" alt="Role: IT systems. Studying: DAW, web development. Based in Spain." width="100%" align="top">
+  <img src="assets/stack.svg" alt="What I use. Web: PHP, Symfony, HTML, CSS. Systems: MySQL, Linux, Docker, Git." width="100%" align="top">
+  <img src="assets/mood.svg" alt="Love it when everything works, hate it when nothing does." width="100%" align="top">
+  <img src="https://streak-stats.demolab.com?user=arnade&hide_current_streak=true&hide_longest_streak=true&disable_animations=true&card_width=495&card_height=150&background=002E63&sideNums=EFF6FD&sideLabels=EFF6FD&dates=C0D2E6&border_radius=0&hide_border=true" alt="Total GitHub contributions" width="100%" align="top">
+</p>
